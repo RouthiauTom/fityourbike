@@ -1,9 +1,11 @@
-# Fityourbike
+# Fityourbike — prototype v0.2.0
 
-Prototype de mesure du pédalage, pour adultes, sur route, gravel et contre-la-montre.
-
-Cette distribution contient les fichiers compilés du site. La vidéo est analysée sur l’appareil du testeur et n’est pas envoyée à GitHub. Les mesures sont expérimentales et ne prescrivent pas encore de réglages physiques.
+Profil, vélos, observation du pédalage et de mouvements de mobilité, repères sous les chaussures et rapport PDF pour adultes.
 
 Site de test : https://routhiautom.github.io/fityourbike/
+
+Cette distribution contient uniquement les fichiers compilés du site. Les vidéos et photos choisies sont traitées dans le navigateur, sans envoi à GitHub. Le brouillon reste en mémoire et sera perdu au rechargement ; le rapport PDF peut être téléchargé sur l’appareil.
+
+Les mesures sont expérimentales. Les plages de réglage, les comptes, le paiement et l’envoi par email restent à développer et à évaluer.
 
 Les licences des composants sont conservées dans le dossier licenses.
