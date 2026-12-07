@@ -1,6 +1,6 @@
 {
   "application": "Fityourbike",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "basePath": "/fityourbike/",
   "modelSha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
   "videoProcessing": "on-device"
