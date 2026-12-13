@@ -1,10 +1,14 @@
-# Fityourbike — prototype v0.6.1
+# Fityourbike — prototype v0.6.2
 
 Site de test : https://routhiautom.github.io/fityourbike/
 
-La version 0.6.1 active « Mon compte » pour les premiers essais personnels avec Supabase. La connexion utilise un lien email à usage unique et les modèles par défaut, sans modification de leur contenu. Utiliser d’abord l’adresse du compte Supabase propriétaire : le service email par défaut est réservé aux adresses de l’équipe. Les tests automatisés simulent Auth sans envoyer d’email ; la réception réelle et les opérations d’une session réelle restent à valider. [Restrictions SMTP Supabase](https://supabase.com/docs/guides/auth/auth-smtp).
+Le compte est disponible dans « Mon compte » pour les premiers essais personnels avec Supabase. La connexion utilise un lien email à usage unique et les modèles par défaut, sans modification de leur contenu. Utiliser d’abord l’adresse du compte Supabase propriétaire : le service email par défaut est réservé aux adresses de l’équipe. Les tests automatisés simulent Auth sans envoyer d’email ; le propriétaire a confirmé en 0.6.1 la connexion réelle, la sauvegarde de l’étude, la conservation d’un rapport et le téléchargement de son PDF. [Restrictions SMTP Supabase](https://supabase.com/docs/guides/auth/auth-smtp).
 
 Ouvrir « Mon compte », demander le lien puis l’ouvrir dans la messagerie. Les paramètres de connexion sont immédiatement retirés de l’URL. La session reste en mémoire et prend fin au rechargement. Sauvegarder volontairement le brouillon avant de quitter la page : le lien peut ouvrir un nouvel onglet.
+
+La version 0.6.2 permet de modifier la fiche d’un vélo et de le retirer de l’étude après confirmation, avec ses seules observations de pédalage. Une correction des mesures de départ après analyse demande confirmation ; les ajustements physiques suivants restent à renseigner dans « Vos mesures après ajustement ». Mettre à jour volontairement les sauvegardes pour y répercuter les changements.
+
+La copie privée présente désormais un aperçu de son contenu avant la reprise. Après confirmation, « Mon étude » s’ouvre directement avec le vélo sélectionné.
 
 La copie privée du compte regroupe profil, vélos, résumés et images du rapport. Son envoi est volontaire, avec confirmation avant remplacement ou suppression. « Mes rapports datés » conserve une copie indépendante par vélo, permettant de télécharger son PDF même après modification ou effacement du brouillon. Une nouvelle copie remplace la précédente pour ce vélo ; aucun historique de versions n’est conservé. Aucun email avec rapport en pièce jointe n’est encore envoyé.
 
