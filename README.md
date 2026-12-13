@@ -1,21 +1,23 @@
-# Fityourbike — prototype v0.6.0
+# Fityourbike — prototype v0.6.1
 
 Site de test : https://routhiautom.github.io/fityourbike/
 
-La version 0.6.0 ajoute un parcours dans « Rapport PDF » : éléments renseignés, partiels, manquants ou non réalisés, avec accès au bon écran, à la bonne vue et au bon exercice. Ce suivi décrit le contenu du rapport sans valider une position ; un PDF reste téléchargeable avec ses limites explicites.
+La version 0.6.1 active « Mon compte » pour les premiers essais personnels avec Supabase. La connexion utilise un lien email à usage unique et les modèles par défaut, sans modification de leur contenu. Utiliser d’abord l’adresse du compte Supabase propriétaire : le service email par défaut est réservé aux adresses de l’équipe. Les tests automatisés simulent Auth sans envoyer d’email ; la réception réelle et les opérations d’une session réelle restent à valider. [Restrictions SMTP Supabase](https://supabase.com/docs/guides/auth/auth-smtp).
 
-Le transfert entre appareils reste disponible dans « Mon étude » : exporter le JSON puis l’importer sur l’autre appareil. Le contenu est vérifié et son remplacement demande confirmation. La copie locale précédente est conservée ; les vidéos doivent être sélectionnées à nouveau pour poursuivre les analyses.
+Ouvrir « Mon compte », demander le lien puis l’ouvrir dans la messagerie. Les paramètres de connexion sont immédiatement retirés de l’URL. La session reste en mémoire et prend fin au rechargement. Sauvegarder volontairement le brouillon avant de quitter la page : le lien peut ouvrir un nouvel onglet.
 
-La lecture Safari attend les images décodées et un cycle de rendu après déplacement, puis les copie avant analyse. Les parcours MP4, la reprise, le transfert et le PDF sont vérifiés sur Chrome et WebKit avec un profil iPhone ; aucun essai sur iPhone physique n’est revendiqué.
+La copie privée du compte regroupe profil, vélos, résumés et images du rapport. Son envoi est volontaire, avec confirmation avant remplacement ou suppression. « Mes rapports datés » conserve une copie indépendante par vélo, permettant de télécharger son PDF même après modification ou effacement du brouillon. Une nouvelle copie remplace la précédente pour ce vélo ; aucun historique de versions n’est conservé. Aucun email avec rapport en pièce jointe n’est encore envoyé.
 
-Le prototype comprend profil, vélos, guides de prise de vue, observation du pédalage et de mouvements de mobilité, repères sous les chaussures, comparaison des réglages déclarés et PDF. Une prise inexploitable ne remplace pas les observations précédentes.
+« Rapport PDF » indique les éléments renseignés, partiels, manquants ou non réalisés, avec accès au bon écran, à la bonne vue et au bon exercice. Ce suivi décrit le contenu du rapport sans valider une position ; un PDF reste téléchargeable avec ses limites explicites.
 
-Cette distribution contient uniquement les fichiers compilés. Les vidéos et photos choisies sont traitées dans le navigateur, sans envoi à GitHub. Les vidéos et trajectoires complètes ne sont pas sauvegardées.
+Le transfert entre appareils est disponible dans « Mon étude » : exporter le JSON puis l’importer sur l’autre appareil. Le contenu est vérifié et son remplacement demande confirmation. La copie locale précédente est conservée ; les vidéos doivent être sélectionnées à nouveau pour poursuivre les analyses.
 
-« Sauvegarder sur cet appareil » conserve volontairement profil, vélos, résumés et images annotées dans ce navigateur. La sauvegarde est manuelle : les changements suivants doivent être sauvegardés à nouveau. Après rechargement, choisir « Reprendre le brouillon ». La copie locale peut être supprimée ; le PDF peut être téléchargé sur l’appareil.
+Le prototype comprend profil, vélos, guides de prise de vue, observation du pédalage et de mouvements de mobilité, repères sous les chaussures, comparaison des réglages déclarés et PDF. Une prise inexploitable ne remplace pas les observations précédentes. Les parcours MP4, la reprise, le transfert et le PDF sont vérifiés sur Chrome et WebKit avec un profil iPhone ; aucun essai sur iPhone physique n’est revendiqué.
 
-Le fichier exporté contient profil, douleurs déclarées, vélos, résumés et images du rapport. Il n’est pas chiffré : le conserver dans un emplacement personnel. L’import ne sauvegarde rien automatiquement ; utiliser ensuite « Sauvegarder sur cet appareil » pour retrouver ces données après fermeture.
+Cette distribution contient uniquement les fichiers compilés. Les vidéos et photos choisies sont traitées dans le navigateur, sans envoi à GitHub ou Supabase. Les vidéos et trajectoires complètes ne sont pas sauvegardées. La clé Supabase intégrée est publique ; les accès aux données exigent une session vérifiée. Aucun secret serveur n’est publié.
 
-Les mesures restent expérimentales et aucune plage de réglage n’est prescrite. Les modules de compte et de rapports datés privés sont développés mais attendent leur raccordement à un service réel ; ils restent désactivés sur ce site public. Le paiement, le quota commercial et l’envoi du rapport par email restent à développer.
+« Sauvegarder sur cet appareil » conserve volontairement profil, vélos, résumés et images annotées dans ce navigateur. La sauvegarde est manuelle et indépendante du compte : les changements suivants doivent être sauvegardés à nouveau. Après rechargement, choisir « Reprendre le brouillon ». La copie locale peut être supprimée ; le PDF peut être téléchargé sur l’appareil.
 
-Les licences des composants sont conservées dans le dossier licenses.
+Le fichier d’étude exporté contient profil, douleurs déclarées, vélos, résumés et images du rapport. Il n’est pas chiffré : le conserver dans un emplacement personnel. L’import ne sauvegarde rien automatiquement.
+
+Les mesures restent expérimentales et aucune plage de réglage n’est prescrite. Le paiement, le quota commercial et l’envoi du rapport par email restent à développer. Les licences des composants sont conservées dans le dossier licenses.
