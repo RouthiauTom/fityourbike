@@ -1,12 +1,16 @@
-# Fityourbike — prototype v0.6.2
+# Fityourbike — prototype v0.7.0
 
 Site de test : https://routhiautom.github.io/fityourbike/
+
+La version 0.7.0 propose un parcours plus visuel : accueil illustré et action suivante, cinq étapes, préparation séparant profil et vélo, choix de pratique par cartes et guides de capture. Les résultats présentent l’image annotée et une courbe adaptée à l’écran ; le bilan met le PDF en évidence.
+
+Les ajustements, transferts, exports et contrôles détaillés sont accessibles à la demande. Les sauvegardes existantes restent compatibles.
 
 Le compte est disponible dans « Mon compte » pour les premiers essais personnels avec Supabase. La connexion utilise un lien email à usage unique et les modèles par défaut, sans modification de leur contenu. Utiliser d’abord l’adresse du compte Supabase propriétaire : le service email par défaut est réservé aux adresses de l’équipe. Les tests automatisés simulent Auth sans envoyer d’email ; le propriétaire a confirmé en 0.6.1 la connexion réelle, la sauvegarde de l’étude, la conservation d’un rapport et le téléchargement de son PDF. [Restrictions SMTP Supabase](https://supabase.com/docs/guides/auth/auth-smtp).
 
 Ouvrir « Mon compte », demander le lien puis l’ouvrir dans la messagerie. Les paramètres de connexion sont immédiatement retirés de l’URL. La session reste en mémoire et prend fin au rechargement. Sauvegarder volontairement le brouillon avant de quitter la page : le lien peut ouvrir un nouvel onglet.
 
-La version 0.6.2 permet de modifier la fiche d’un vélo et de le retirer de l’étude après confirmation, avec ses seules observations de pédalage. Une correction des mesures de départ après analyse demande confirmation ; les ajustements physiques suivants restent à renseigner dans « Vos mesures après ajustement ». Mettre à jour volontairement les sauvegardes pour y répercuter les changements.
+La gestion des vélos permet de modifier la fiche d’un vélo et de le retirer de l’étude après confirmation, avec ses seules observations de pédalage. Une correction des mesures de départ après analyse demande confirmation ; les ajustements physiques suivants restent à renseigner dans « Vos mesures après ajustement ». Mettre à jour volontairement les sauvegardes pour y répercuter les changements.
 
 La copie privée présente désormais un aperçu de son contenu avant la reprise. Après confirmation, « Mon étude » s’ouvre directement avec le vélo sélectionné.
 
