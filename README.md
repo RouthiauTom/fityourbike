@@ -1,8 +1,10 @@
-# Fityourbike — prototype v0.7.0
+# Fityourbike — prototype v0.8.0
 
 Site de test : https://routhiautom.github.io/fityourbike/
 
-La version 0.7.0 propose un parcours plus visuel : accueil illustré et action suivante, cinq étapes, préparation séparant profil et vélo, choix de pratique par cartes et guides de capture. Les résultats présentent l’image annotée et une courbe adaptée à l’écran ; le bilan met le PDF en évidence.
+La version 0.8.0 ajoute les études de test liées à un profil et un vélo : compteur de cinq vidéos valides, reprise et PDF. Cette fonction apparaîtra après la mise à jour du service Supabase existant ; aucun paiement n’est activé.
+
+Le site propose un parcours plus visuel : accueil illustré et action suivante, cinq étapes, préparation séparant profil et vélo, choix de pratique par cartes et guides de capture. Les résultats présentent l’image annotée et une courbe adaptée à l’écran ; le bilan met le PDF en évidence.
 
 Les ajustements, transferts, exports et contrôles détaillés sont accessibles à la demande. Les sauvegardes existantes restent compatibles.
 
